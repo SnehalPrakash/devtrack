@@ -8,7 +8,7 @@ Status: pending
 - [ ] `06_release/output/` updated with production build & live smoke test evidence
 
 ## Final Submission Checklist
-- [ ] **Public GitHub repository:** Repo is public, clean, and contains no `.env` or secret credentials
+- [x] **Public GitHub repository:** Repo is public, clean, and contains no `.env` or secret credentials (https://github.com/SnehalPrakash/devtrack)
 - [ ] **Working deployed application:** Frontend and backend deployed and communicating properly in production
 - [ ] **Successful production build:** Client build (`npm run build`) and backend startup/tests verified cleanly
 - [ ] **Screenshots:** Clear UI screenshots committed/embedded and referenced in `README.md`

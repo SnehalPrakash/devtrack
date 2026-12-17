@@ -43,8 +43,8 @@ See [`_shared/PRODUCT.md`](./_shared/PRODUCT.md), [`_shared/ARCHITECTURE.md`](./
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone <GITHUB_REPO_URL>
-   cd <REPO_DIRECTORY>
+   git clone https://github.com/SnehalPrakash/devtrack.git
+   cd devtrack
    ```
 2. Configure environment variables using placeholders from `.env.example`:
    - Copy `apps/server/.env.example` to `apps/server/.env` and set `PORT` (default `5001`), `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`, and `CLIENT_ORIGIN` (`http://localhost:5173`).
@@ -92,7 +92,7 @@ _Pending live deployment and final screenshot capture in Stage 06._
 
 - **Frontend URL:** `<PENDING_DEPLOYMENT>`
 - **Backend API URL:** `<PENDING_DEPLOYMENT>`
-- **Public GitHub Repository:** `<PENDING_REPOSITORY_URL>`
+- **Public GitHub Repository:** https://github.com/SnehalPrakash/devtrack
 
 ---
 
